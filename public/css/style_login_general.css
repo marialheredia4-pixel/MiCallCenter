@@ -1,0 +1,157 @@
+/* 1. Fondo Azul Rey Profundo (Técnico) */
+body {
+    background-color: #050b18 !important; /* Azul espacio profundo */
+    color: #ffffff;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Resplandor de fondo para dar profundidad */
+body::before {
+    content: "";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.logo-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+}
+
+.logo-container img {
+    height: 60px;
+    filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5));
+}
+
+/* 2. Tarjeta Estilo Cristal (Glassmorphism) */
+.login-card {
+    background: rgba(255, 255, 255, 0.03); /* Transparencia */
+    backdrop-filter: blur(20px); /* Desenfoque de fondo */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.icon-header {
+    width: 85px;
+    height: 85px;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 2.8rem;
+    color: white;
+    transition: 0.4s;
+}
+
+/* 3. COLORES NEÓN DINÁMICOS POR ROL */
+
+/* Cliente - Verde Neón */
+.bg-cliente { 
+    background-color: transparent !important;
+    border: 2px solid #00ff88;
+    color: #00ff88 !important;
+    box-shadow: inset 0 0 15px #00ff88, 0 0 20px rgba(0, 255, 136, 0.4);
+}
+.btn-cliente { 
+    background: transparent !important;
+    border: 2px solid #00ff88 !important;
+    color: #00ff88 !important;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+}
+.btn-cliente:hover { 
+    background: #00ff88 !important; 
+    color: #050b18 !important;
+    box-shadow: 0 0 30px #00ff88 !important;
+}
+
+/* Empleado - Azul Eléctrico */
+.bg-empleado { 
+    background-color: transparent !important;
+    border: 2px solid #00d4ff;
+    color: #00d4ff !important;
+    box-shadow: inset 0 0 15px #00d4ff, 0 0 20px rgba(0, 212, 255, 0.4);
+}
+.btn-empleado { 
+    background: transparent !important;
+    border: 2px solid #00d4ff !important;
+    color: #00d4ff !important;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+.btn-empleado:hover { 
+    background: #00d4ff !important; 
+    color: #050b18 !important;
+    box-shadow: 0 0 30px #00d4ff !important;
+}
+
+/* Supervisor - Morado/Rosa Neón */
+.bg-supervisor { 
+    background-color: transparent !important;
+    border: 2px solid #cc00ff;
+    color: #cc00ff !important;
+    box-shadow: inset 0 0 15px #cc00ff, 0 0 20px rgba(204, 0, 255, 0.4);
+}
+.btn-supervisor { 
+    background: transparent !important;
+    border: 2px solid #cc00ff !important;
+    color: #cc00ff !important;
+    box-shadow: 0 0 10px rgba(204, 0, 255, 0.2);
+}
+.btn-supervisor:hover { 
+    background: #cc00ff !important; 
+    color: #050b18 !important;
+    box-shadow: 0 0 30px #cc00ff !important;
+}
+
+/* 4. Formulario Estilo Tech */
+.form-label {
+    color: #a0aec0 !important;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 14px;
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white !important;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* Caja de Demo */
+.demo-box {
+    background-color: rgba(0, 212, 255, 0.05);
+    border: 1px dashed rgba(0, 212, 255, 0.3);
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 0.8rem;
+    color: #4facfe;
+}
+
+.text-muted { color: #8892b0 !important; }

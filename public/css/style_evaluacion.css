@@ -1,0 +1,84 @@
+:root {
+    --bg-dark: #0a0e1a;
+    --cyan-neon: #00f2ff;
+    --cyan-pastel: #a1eaff;
+    --warning-neon: #ffcc00;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body.bg-main {
+    background-color: var(--bg-dark);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.bg-glow {
+    position: fixed;
+    top: 50%; left: 50%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0, 242, 255, 0.08) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.bg-glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+}
+
+.card-main {
+    border-radius: 25px;
+}
+
+.border-cyan-pro { border: 1px solid var(--cyan-pastel) !important; }
+
+.text-cyan { color: var(--cyan-neon) !important; }
+
+/* Estrellas */
+.star-rating i {
+    font-size: 2rem;
+    color: rgba(255,255,255,0.2);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.star-rating i.active {
+    color: var(--warning-neon);
+    text-shadow: 0 0 15px rgba(255, 204, 0, 0.5);
+}
+
+/* Botones de radio personalizados */
+.btn-outline-cyan {
+    border-color: var(--cyan-pastel);
+    color: var(--cyan-pastel);
+}
+
+.btn-outline-cyan:hover, .btn-check:checked + .btn-outline-cyan {
+    background-color: var(--cyan-pastel);
+    color: #000;
+}
+
+.btn-warning-neon {
+    background-color: var(--warning-neon);
+    color: black;
+    border: none;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+}
+
+.btn-warning-neon:hover {
+    background-color: #ffd700;
+    transform: translateY(-2px);
+}
+
+/* Footer y Texto Blanco */
+footer span {
+    color: #ffffff !important;
+}
+
+.border-glass {
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.bg-dark-glass {
+    background: rgba(0,0,0,0.3);
+}

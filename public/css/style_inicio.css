@@ -1,0 +1,75 @@
+:root {
+    --bg-dark: #0a0e1a;
+    --cyan-neon: #00f2ff;
+    --cyan-pastel: #a1eaff;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body.bg-main {
+    background-color: var(--bg-dark);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: white;
+}
+
+.bg-glow {
+    position: fixed;
+    top: 50%; left: 50%;
+    width: 900px; height: 900px;
+    background: radial-gradient(circle, rgba(0, 242, 255, 0.05) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.bg-glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+}
+
+.bg-glass-dark {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #fff, var(--cyan-neon));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tracking-widest { letter-spacing: 0.5em; }
+.tracking-wider { letter-spacing: 0.2em; }
+
+.btn-cyan-pro {
+    background-color: var(--cyan-pastel);
+    border: none;
+    color: #0a0e1a;
+    transition: all 0.3s ease;
+    border-radius: 12px;
+}
+
+.btn-cyan-pro:hover {
+    background-color: var(--cyan-neon);
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.4);
+}
+
+.icon-circle-lg {
+    width: 80px; height: 80px;
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.2rem;
+}
+
+.bg-cyan-soft { background: rgba(0, 242, 255, 0.1); }
+.text-cyan-neon { color: var(--cyan-neon); }
+.shadow-cyan { box-shadow: 0 0 15px rgba(0, 242, 255, 0.2); }
+
+.pilar-card {
+    transition: transform 0.3s ease;
+    border-radius: 20px;
+}
+
+.pilar-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.02);
+}

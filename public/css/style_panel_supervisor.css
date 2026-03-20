@@ -1,0 +1,97 @@
+:root {
+    --bg-dark: #0a0e1a;
+    --green-neon: #00ffaa;      /* Verde menta brillante */
+    --green-pastel: #b2ffdb;    /* Verde menta claro para bordes */
+    --warning-neon: #ffcc00;    /* Para la sección de conclusiones */
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body.bg-main {
+    background-color: var(--bg-dark);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: white;
+}
+
+/* Efecto de resplandor de fondo en verde */
+.bg-glow {
+    position: fixed;
+    top: 50%; left: 50%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0, 255, 170, 0.08) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.bg-glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+}
+
+.card-custom {
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* ESTILOS VERDE MENTA (MANDO SUPERVISOR) */
+.border-green-pro { border: 1px solid var(--green-pastel) !important; }
+.text-green-mint { color: var(--green-neon) !important; }
+.shadow-green { box-shadow: 0 0 15px rgba(0, 255, 170, 0.2); }
+
+.btn-green-mint {
+    background-color: var(--green-pastel);
+    border: none;
+    color: #0a0e1a;
+    font-weight: bold;
+}
+
+.btn-green-mint:hover {
+    background-color: var(--green-neon);
+    box-shadow: 0 0 20px rgba(0, 255, 170, 0.4);
+}
+
+.btn-outline-green-mint {
+    border: 1px solid var(--green-neon);
+    color: var(--green-neon);
+    background: transparent;
+}
+
+.btn-outline-green-mint:hover {
+    background: var(--green-neon);
+    color: #0a0e1a;
+}
+
+/* ESTILOS DE ADVERTENCIA / CONCLUSIONES */
+.border-warning-neon { border: 1px solid var(--warning-neon) !important; }
+.btn-warning-neon {
+    background-color: var(--warning-neon);
+    color: black;
+    border: none;
+}
+
+/* TABLAS Y FORMULARIOS */
+.form-control, .form-select {
+    background-color: rgba(0,0,0,0.5) !important;
+    border-color: #333 !important;
+    color: white !important;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--green-neon) !important;
+    box-shadow: 0 0 10px rgba(0, 255, 170, 0.2);
+}
+
+.table thead th {
+    color: var(--green-pastel) !important;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #333;
+}
+
+.table tbody td {
+    color: #ffffff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+footer span {
+    color: #ffffff !important;
+}

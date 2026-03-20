@@ -1,0 +1,79 @@
+:root {
+    --bg-dark: #0a0e1a;
+    --cyan-neon: #00f2ff;
+    --cyan-pastel: #a1eaff;
+    --warning-neon: #ffcc00;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body.bg-main {
+    background-color: var(--bg-dark);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: white;
+}
+
+.bg-glow {
+    position: fixed;
+    top: 50%; left: 50%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0, 242, 255, 0.1) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.bg-glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+}
+
+.card-custom {
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* ESTILOS AZUL CIAN (REEMPLAZA AL VERDE) */
+.border-cyan-pro { border: 1px solid var(--cyan-pastel) !important; }
+.bg-cyan-pro { background-color: var(--cyan-pastel) !important; }
+.shadow-cyan { box-shadow: 0 0 15px rgba(161, 234, 255, 0.3); }
+
+.btn-cyan-pro {
+    background-color: var(--cyan-pastel);
+    border: none;
+    color: #0a0e1a;
+}
+
+.btn-cyan-pro:hover {
+    background-color: var(--cyan-neon);
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.4);
+}
+
+/* OTROS ESTILOS */
+.border-warning-neon { border: 1px solid var(--warning-neon) !important; }
+.shadow-warning { box-shadow: 0 0 20px rgba(255, 204, 0, 0.2); }
+
+.icon-circle {
+    width: 60px; height: 60px;
+    border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem;
+}
+
+.bg-warning-neon { background: var(--warning-neon); }
+
+.form-control {
+    background-color: rgba(0,0,0,0.5) !important;
+    border-color: #333 !important;
+    color: white !important;
+}
+
+.btn-warning-neon {
+    background-color: var(--warning-neon);
+    color: black;
+}
+
+.text-cyan { color: var(--cyan-neon) !important; }
+
+/* FORZAR LETRAS BLANCAS */
+.table thead th, .table tbody td, footer span {
+    color: #ffffff !important;
+}
